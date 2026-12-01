@@ -1,7 +1,7 @@
-Fix MSI MPG321URX Volume Mount
+Fix MSI MPG321UX Volume Mount
 ==============================
 
-The MSI MPG321URX mounts a volume containing a README and a link to companion software. This volume constantly remounts if you remove it
+The MSI MPG321UX mounts a volume containing a README and a link to companion software. This volume constantly remounts if you remove it
 which is an annoying and consumer hostile persistence. There is no setting to disable it.
 
 To fix this there are a few simple steps to follow:
