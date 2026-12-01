@@ -9,7 +9,7 @@ To fix this there are a few simple steps to follow:
 Step 1: Get the volume's UUID
 -----------------------------
 
-With the monitor awake and the `NO NAME` mounted:
+With the monitor awake and the `NO NAME` volume mounted:
 
 ```zsh
 diskutil info "/Volumes/NO NAME" | grep -E "Volume UUID|Type \(Bundle\)|File System Personality"
@@ -58,4 +58,4 @@ Put the monitor to sleep or switch away via KVM and then switch back.
 ls /Volumes
 ```
 
-`NO NAME` should not appear, and putting the monitor to sleep should no longer result in the incorrect ejection warnings.
+`NO NAME` should not appear, and putting the monitor to sleep should no longer result in the disk not ejected properly warnings.
